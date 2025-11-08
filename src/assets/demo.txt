@@ -1,0 +1,392 @@
+{
+  "status": "success",
+  "totalResults": 3003,
+  "results": [
+    {
+      "article_id": "ba90e86a660ff4e9502b03805981ee52",
+      "link": "https://www.prnewswire.com/news-releases/stockholder-alert-robbins-llp-informs-investors-of-the-carmax-inc-class-action-lawsuit-302603299.html",
+      "title": "Stockholder Alert: Robbins LLP Informs Investors of the CarMax, Inc. Class Action Lawsuit",
+      "description": "SAN DIEGO, Nov. 4, 2025 /PRNewswire/ -- Robbins LLP informs stockholders that a class action was filed on behalf of all investors who purchased or otherwise acquired CarMax, Inc. (NYSE:KMX) securities between June 20, 2025 and September 24, 2025. CarMax sells used cars. It describes...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "lgl"
+      ],
+      "creator": [
+        "Cision PR Newswire"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "business"
+      ],
+      "pubDate": "2025-11-04 05:21:00",
+      "pubDateTZ": "UTC",
+      "image_url": "https://mma.prnewswire.com/media/1321386/Robbins_LLP_Logo.jpg?p=original",
+      "video_url": null,
+      "source_id": "cision",
+      "source_name": "Pr Newswire",
+      "source_priority": 90496,
+      "source_url": "https://www.prnewswire.com",
+      "source_icon": "https://n.bytvi.com/cision.jpg",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": true
+    },
+    {
+      "article_id": "c1c56e0a827e1f144dd3655d74cffe82",
+      "link": "https://invezz.com/news/2025/11/04/heres-why-south-koreas-kospi-index-has-soared-this-year/",
+      "title": "Here’s why South Korea’s KOSPI Index has soared this year",
+      "description": "The KOSPI Composite Index remains in a strong bull run this year and is hovering near its all-time high as most South Korean stocks have surged. It was trading at KRW 4,140, up by 81% from its lowest level this year, making it one of the best-performing indices. Why the KOSPI Composite Index has soared [...]",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "stock market",
+        "indices",
+        "trading ideas",
+        "kvue"
+      ],
+      "creator": [
+        "Crispus Nyaga"
+      ],
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "business"
+      ],
+      "pubDate": "2025-11-04 05:20:48",
+      "pubDateTZ": "UTC",
+      "image_url": "https://invezz.com/wp-content/uploads/2025/10/20251029_1840_Summit-Trade-Agreement_simple_compose_01k8r1bvpfe64tnhn051ywgw4g.png",
+      "video_url": null,
+      "source_id": "invezz",
+      "source_name": "Invezz",
+      "source_priority": 77196,
+      "source_url": "https://invezz.com",
+      "source_icon": "https://n.bytvi.com/invezz.jpg",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "9df348e53000a52f9529f30dc4d608f5",
+      "link": "https://www.thehindubusinessline.com/markets/fitch-revises-adani-ports-and-aesl-outlook-to-stable-affirms-bbb-rating/article70238831.ece",
+      "title": "Fitch revises Adani Ports and AESL outlook to stable, affirms ‘BBB-‘ rating",
+      "description": "Rating agency cites robust port portfolio, strong cash flows, capex flexibility and manageable risks as reasons for upgrade",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "markets"
+      ],
+      "creator": [
+        "BL Ahmedabad Bureau"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "business"
+      ],
+      "pubDate": "2025-11-04 05:20:21",
+      "pubDateTZ": "UTC",
+      "image_url": "https://bl-i.thgim.com/public/incoming/6xk13q/article70238850.ece/alternates/LANDSCAPE_1200/2025-06-30T031018Z_1283242600_RC2H9BATU4D6_RTRMADP_3_INDIA-DEBT-BONDS-ADANI-ENTR.JPG",
+      "video_url": null,
+      "source_id": "thehindubusinessline",
+      "source_name": "The Hindu - Business Line",
+      "source_priority": 33540,
+      "source_url": "https://www.thehindubusinessline.com",
+      "source_icon": "https://n.bytvi.com/thehindubusinessline.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "698032c690c87f04930b7a70016d3d1e",
+      "link": "https://www.kens5.com/article/syndication/associatedpress/trumps-not-going-to-the-supreme-court-hearing-on-tariffs-but-his-treasury-secretary-will-be-there/616-974cbb02-0f92-47d7-98da-fdf1ef39bd0c",
+      "title": "Trump's not going to the Supreme Court hearing on tariffs. But his treasury secretary will be there",
+      "description": "Treasury Secretary Scott Bessent says he plans to take a “ringside seat” at the U.S. Supreme Court on Wednesday.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "syndication",
+        "news",
+        "associatedpress",
+        "nation-world"
+      ],
+      "creator": [
+        "FATIMA HUSSEIN"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "world"
+      ],
+      "pubDate": "2025-11-04 05:19:46",
+      "pubDateTZ": "UTC",
+      "image_url": "https://media.tegna-media.com/assets/AssociatedPress/images/85df1e19-940a-488f-a783-c1570af617f2/20251104T033523/85df1e19-940a-488f-a783-c1570af617f2_750x422.jpg",
+      "video_url": null,
+      "source_id": "kens5",
+      "source_name": "Kens5.com",
+      "source_priority": 34349,
+      "source_url": "https://www.kens5.com",
+      "source_icon": "https://n.bytvi.com/kens5.jpeg",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": true
+    },
+    {
+      "article_id": "f8b058a8690d9f095a8cabee6d2c3a36",
+      "link": "https://www.insidermonkey.com/blog/argus-lowers-price-target-on-american-tower-amt-amid-tariff-uncertainty-1639571/",
+      "title": "Argus Lowers Price Target on American Tower (AMT) Amid Tariff Uncertainty",
+      "description": "American Tower Corporation (NYSE:AMT) is included among the 13 Best Consistent Dividend Stocks to Buy Now. On October 30, A‍r‍gus anal‍yst⁠ Mar​ie Ferguson​ reduced the firm’s price target on American Tower Corporation (NYSE:AMT) to $210 from $2‌30 while maintaining a Buy rat‍ing. The revision reflects the recent pullback​ in the stock and ongoing tariff-related uncertainty.‍ [...]",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "nyse:amt",
+        "yahoo finance",
+        "news",
+        "american tower corporation (nyse:amt)"
+      ],
+      "creator": [
+        "Vardah Gill"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "business"
+      ],
+      "pubDate": "2025-11-04 05:18:08",
+      "pubDateTZ": "UTC",
+      "image_url": "https://imonkey-blog.imgix.net/blog/wp-content/uploads/2021/09/10063548/neonbrand-4N3iHYmqy_E-unsplash.jpg",
+      "video_url": null,
+      "source_id": "insidermonkey",
+      "source_name": "Insider Trading",
+      "source_priority": 27496,
+      "source_url": "https://www.insidermonkey.com",
+      "source_icon": "https://n.bytvi.com/insidermonkey.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": true
+    },
+    {
+      "article_id": "64e023f43bd023d827c040b526b48ce9",
+      "link": "https://www.republicworld.com/business/who-s-selling-starbucks-and-other-us-companies-trimming-china-exposure",
+      "title": "Whos Selling? Starbucks And other US Companies Trimming China Exposure",
+      "description": "By Waylon Cunningham Nov 3 (Reuters) - Starbucks announced on Monday it was selling a majority stake in its China business to Boyu Capital in a deal valued at $4 billion, about a year after CEO Brian",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "reuters_official,starbucks ,china ,boyu capital,ceo brian niccol"
+      ],
+      "creator": [
+        "Thomson Reuters"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "business",
+        "top"
+      ],
+      "pubDate": "2025-11-04 05:17:41",
+      "pubDateTZ": "UTC",
+      "image_url": "https://img.republicworld.com/rimages/download7-170254850571616_9.webp?format=webp&h=225&q=75&w=400",
+      "video_url": null,
+      "source_id": "republicworld",
+      "source_name": "Republic World",
+      "source_priority": 17361,
+      "source_url": "https://www.republicworld.com",
+      "source_icon": "https://n.bytvi.com/republicworld.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": true
+    },
+    {
+      "article_id": "ca8f35a97cf76025d83308e0969d1fba",
+      "link": "https://ca.news.yahoo.com/jon-stewart-torches-trump-gatsby-051601037.html",
+      "title": "Jon Stewart Torches Trump’s Gatsby-Themed Party Amid Looming Hunger Crisis: “Doesn’t Give A F— About Even Looking Like He Gives A F—“",
+      "description": "Kicking off his monologue on tonight’s episode of The Daily Show, Jon Stewart addressed his recently renewed contract, thanking fans for their support, as well as the Los Angeles Dodgers’ triumph over the Toronto Blue Jays, joking about America’s biggest “enemy” — Canada. Similar to John Oliver last night, the political comic delved straight into ...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "politics"
+      ],
+      "creator": [
+        "Deadline"
+      ],
+      "language": "english",
+      "country": [
+        "canada"
+      ],
+      "category": [
+        "sports"
+      ],
+      "pubDate": "2025-11-04 05:16:01",
+      "pubDateTZ": "UTC",
+      "image_url": "https://s.yimg.com/ny/api/res/1.2/WkZivOp9mF3B_ca8IrlXjg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD02ODc7Y2Y9d2VicA--/https://media.zenfs.com/en/deadline.com/ccbf4d04a54f653dd2369b53d833e3a8",
+      "video_url": null,
+      "source_id": "yahoo",
+      "source_name": "Yahoo! News",
+      "source_priority": 17,
+      "source_url": "https://news.yahoo.com",
+      "source_icon": "https://n.bytvi.com/yahoo.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "f4388221b8b8ae552e5869d5abe714cb",
+      "link": "https://deadline.com/2025/11/jon-stewart-the-daily-show-trump-great-gatsby-snap-freeze-1236606161/",
+      "title": "Jon Stewart Torches Trump’s Gatsby-Themed Party Amid Looming Hunger Crisis: “Doesn’t Give A F— About Even Looking Like He Gives A F—“",
+      "description": "Kicking off his monologue on tonight’s episode of The Daily Show, Jon Stewart addressed his recently renewed contract, thanking fans for their support, as well as the Los Angeles Dodgers’ triumph over the Toronto Blue Jays, joking about America’s biggest “enemy” — Canada. Similar to John Oliver last night, the political comic delved straight into [...]",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "the daily show",
+        "jon stewart",
+        "donald trump",
+        "late night tv",
+        "the great gatsby",
+        "government shutdown"
+      ],
+      "creator": [
+        "Natalie Oganesyan"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "entertainment"
+      ],
+      "pubDate": "2025-11-04 05:16:01",
+      "pubDateTZ": "UTC",
+      "image_url": "https://deadline.com/wp-content/uploads/2025/11/Screenshot-2025-11-03-at-9.10.30%20PM.png",
+      "video_url": null,
+      "source_id": "deadline",
+      "source_name": "Deadline",
+      "source_priority": 2620,
+      "source_url": "https://deadline.com",
+      "source_icon": "https://n.bytvi.com/deadline.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": true
+    },
+    {
+      "article_id": "a281b8171d8d444217a03ab2edf213c6",
+      "link": "https://www.theepochtimes.com/us/treasury-secretary-bessent-to-attend-tariffs-argument-at-supreme-court-5939451",
+      "title": "Treasury Secretary Bessent to Attend Tariffs Argument at Supreme Court",
+      "description": "Bessent said he’ll be in court ‘to emphasize that this is an economic emergency.’",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "us",
+        "us politics",
+        "us news",
+        "business",
+        "tariffs",
+        "economy",
+        "executive branch",
+        "us supreme court",
+        "policies & impacts",
+        "courts"
+      ],
+      "creator": [
+        "Matthew Vadum"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "business"
+      ],
+      "pubDate": "2025-11-04 05:13:54",
+      "pubDateTZ": "UTC",
+      "image_url": "https://img.theepochtimes.com/assets/uploads/2025/11/01/id5938442-Bessent-GettyImages-2240743699-sb-1080x720.jpg",
+      "video_url": null,
+      "source_id": "theepochtimes",
+      "source_name": "The Epoch Times",
+      "source_priority": 10731,
+      "source_url": "https://www.theepochtimes.com",
+      "source_icon": "https://n.bytvi.com/theepochtimes.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "c8915c0be30d66ee8f8da22c2bcf943e",
+      "link": "https://www.thestandard.com.hk/china-news/article/315902/China-FM-slams-Germanys-microphone-diplomacy",
+      "title": "China FM slams Germany's 'microphone diplomacy'",
+      "description": "China's top diplomat Wang Yi told his German counterpart that Berlin should not engage in \"microphone diplomacy\", just weeks after his visit to Beijing was postponed.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "china,foreign minister,germany,microphone diplomacy"
+      ],
+      "creator": [
+        "The Standard 英文虎報"
+      ],
+      "language": "english",
+      "country": [
+        "hong kong"
+      ],
+      "category": [
+        "politics",
+        "top"
+      ],
+      "pubDate": "2025-11-04 05:12:31",
+      "pubDateTZ": "UTC",
+      "image_url": "https://image.hkstandard.com.hk/f/1024p0/0x0/100/none/206fb31daecceb48506a66c29d1f30bb/2025-11/c.jpg",
+      "video_url": null,
+      "source_id": "thestandard_hk",
+      "source_name": "The Standard 英文虎報",
+      "source_priority": 42604,
+      "source_url": "https://www.thestandard.com.hk",
+      "source_icon": "https://n.bytvi.com/thestandard_hk.jpg",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": true
+    }
+  ],
+  "nextPage": "1762233151515009552"
+}

@@ -1,0 +1,13 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family:serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+    /* background: linear-gradient(90deg,#F1EFE9,#F2EFE8); */
+    /* background-color: #F1EFE9; */
+}

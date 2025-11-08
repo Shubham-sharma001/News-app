@@ -1,0 +1,14 @@
+.main-frame{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    /* gap: 2px; */
+    width: 100vw;
+    height: 100%;
+    /* height: 89vh; */
+    /* background-color: black; */
+    padding: 5px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
